@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 640" role="img" aria-labelledby="title desc">
+<title id="title">moteus c1 기반 모터제어기 시스템 구조</title><desc id="desc">전력은 DC 입력에서 인버터와 모터로 흐르고 전류와 회전자 센서가 MCU로 피드백된다. CAN 호스트와 MCU가 명령과 상태를 교환한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52788a"/></marker></defs>
+<style>text{font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;fill:#19374b}.b{fill:#fff;stroke:#9ebbc7;stroke-width:1.5;rx:12}.ext{fill:#edf2f5;stroke:#b4c2ca;stroke-dasharray:5 4;rx:12}.code{font-size:12px;fill:#0b8478;font-weight:700}.head{font-size:17px;font-weight:700}.sub{font-size:13px;fill:#5d7484}.line{fill:none;stroke:#52788a;stroke-width:2;marker-end:url(#arrow)}.power{stroke:#c58b41;stroke-width:3}.label{font-size:12px;fill:#627788}</style>
+<rect width="1140" height="640" fill="#f7fafb" rx="14"/>
+<rect x="160" y="36" width="800" height="565" rx="18" fill="#edf7f4" stroke="#b6d8ce" stroke-dasharray="7 5"/><text x="184" y="61" class="head">자체 Motor Controller Rev.A · c1 r1.2 기반</text>
+<rect class="ext" x="12" y="104" width="125" height="90"/><text x="28" y="136" class="head">외부 DC 전원</text><text x="28" y="160" class="sub">전력 공급·회생 흡수</text>
+<rect class="b" x="185" y="88" width="224" height="120"/><text x="202" y="112" class="code">SYS-ARC-001</text><text x="202" y="139" class="head">전원 입력·DC 링크</text><text x="202" y="164" class="sub">MAX15062 / TLV70233</text><text x="202" y="185" class="sub">5 V · 3.3 V</text>
+<rect class="b" x="569" y="88" width="355" height="120"/><text x="589" y="112" class="code">SYS-ARC-002</text><text x="589" y="139" class="head">DRV8323 + 3상 인버터</text><text x="589" y="164" class="sub">3x PWM · MOSFET 6개 · 하드웨어 보호</text><text x="589" y="185" class="sub">전력·게이트 루프·방열 형상 유지</text>
+<rect class="ext" x="992" y="104" width="135" height="90"/><text x="1010" y="137" class="head">3상 모터·부하</text><text x="1010" y="162" class="sub">로터 자석</text>
+<path class="line power" d="M137 148H185"/><path class="line power" d="M409 148H569"/><text class="label" x="451" y="137">DC BUS</text><path class="line power" d="M924 148H992"/><text class="label" x="940" y="137">A/B/C</text>
+<rect class="b" x="185" y="266" width="224" height="100"/><text x="202" y="290" class="code">SYS-ARC-003</text><text x="202" y="316" class="head">전류·전압·온도 측정</text><text x="202" y="341" class="sub">2 mΩ · CSA · ADC</text>
+<rect class="b" x="680" y="266" width="244" height="100"/><text x="698" y="290" class="code">SYS-ARC-004</text><text x="698" y="316" class="head">AS5047P · 위치 처리</text><text x="698" y="341" class="sub">onboard SPI · 14 bit</text>
+<rect class="b" x="445" y="408" width="479" height="152"/><text x="466" y="433" class="code">SYS-ARC-005 / 006 / 008 / 009</text><text x="466" y="461" class="head">STM32G474 · 원본 FW · 170 MHz</text><text x="466" y="487" class="sub">PWM/ADC ISR + PendSV → FOC · 위치/속도 PID</text><text x="466" y="512" class="sub">30 kHz PWM / 30 kHz 제어 · 모드·보호·설정·진단</text><text x="466" y="537" class="sub">HW family=2 · SWD/CAN 업데이트</text>
+<rect class="b" x="185" y="430" width="224" height="110"/><text x="202" y="454" class="code">SYS-ARC-007</text><text x="202" y="481" class="head">CAN FD 인터페이스</text><text x="202" y="507" class="sub">TCAN1057 · 1M / 5M</text>
+<rect class="ext" x="12" y="440" width="125" height="90"/><text x="28" y="473" class="head">Host / 개발 PC</text><text x="28" y="498" class="sub">moteus client/tool</text>
+<path class="line" d="M298 208V266"/><text class="label" x="309" y="241">VBAT·공급</text><path class="line" d="M680 208V239H360V266"/><text class="label" x="464" y="231">상전류 피드백</text>
+<path class="line" d="M1056 194V313H924"/><text class="label" x="980" y="300">각도</text><path class="line" d="M297 366V391H503V408"/><text class="label" x="332" y="383">ADC</text><path class="line" d="M802 366V408"/><text class="label" x="811" y="391">SPI</text>
+<path class="line" d="M620 408V208"/><text class="label" x="440" y="291">PWM / ENABLE / HIZ</text><path class="line" d="M649 208V408"/><text class="label" x="513" y="336">nFAULT / SPI</text>
+<path class="line" d="M137 485H185"/><path class="line" d="M409 485H445"/><text class="label" x="190" y="579">SYS-ARC-010: 기구·열·커넥터·제조 제약은 전 블록에 적용</text>
+<text class="sub" x="185" y="624">구조도는 설계 책임과 주요 흐름을 표현한다. 상세 핀·정지 동작·형상은 본문 참조.</text>
+</svg>

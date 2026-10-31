@@ -1,0 +1,218 @@
+{
+  "repository": "https://github.com/mjbots/moteus",
+  "commit": "8f747f4ac448d117c1390b77ca2d80c27e751a56",
+  "hardware": "hw/c1/r1.2",
+  "date": "2026-10-31",
+  "source_files": [
+    {
+      "id": "R01",
+      "title": "c1 회로·PCB",
+      "path": "hw/c1/r1.2/moteus_c1.kicad_pcb",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/moteus_c1.kicad_pcb",
+      "sha256": "55009c8c05b55c7ac7426857832b37bf56279c9bd3b4f886e3262a0a83804c27"
+    },
+    {
+      "id": "R02",
+      "title": "전원 입력·5V·3.3V",
+      "path": "hw/c1/r1.2/power_input.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/power_input.kicad_sch",
+      "sha256": "c92413c5d3bd07c00fd9a94bd3def5efa798e97a550088f93d94ae82e8ddd1d0"
+    },
+    {
+      "id": "R03",
+      "title": "게이트 드라이버",
+      "path": "hw/c1/r1.2/gate_driver.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/gate_driver.kicad_sch",
+      "sha256": "953ea4a3d9f3cfcafc8cf4bb9bb80c7f7a10e30f06aa5b24100b39fc2eaae6c5"
+    },
+    {
+      "id": "R04",
+      "title": "3상 하프브리지",
+      "path": "hw/c1/r1.2/h_bridge.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/h_bridge.kicad_sch",
+      "sha256": "81fa4ce030f9dfab48cba03d42af8ea0fc111f6fba496455404011af305b63ef"
+    },
+    {
+      "id": "R05",
+      "title": "전류 입력 필터",
+      "path": "hw/c1/r1.2/current_sense.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/current_sense.kicad_sch",
+      "sha256": "7241cce4001afa07cac2a65da9b424aa3e26be5ece4ddd0c221e974b02b6acfd"
+    },
+    {
+      "id": "R06",
+      "title": "전압·온도 측정",
+      "path": "hw/c1/r1.2/vt_sense.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/vt_sense.kicad_sch",
+      "sha256": "424dddf94c0a88b5bd21fcad907991a75ee84ae42b882cf5052059a9f07c1ced"
+    },
+    {
+      "id": "R07",
+      "title": "MCU·SWD",
+      "path": "hw/c1/r1.2/stm32g4.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/stm32g4.kicad_sch",
+      "sha256": "990cda07fc72dd9088e7d8692376b6caa20c5b92fa60bf5edc5792d2d9cf5948"
+    },
+    {
+      "id": "R08",
+      "title": "CAN 물리층",
+      "path": "hw/c1/r1.2/can.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/can.kicad_sch",
+      "sha256": "608666e955182c7077eea94d5b6df0923389af70e6825bc936c296352d290115"
+    },
+    {
+      "id": "R09",
+      "title": "온보드 엔코더",
+      "path": "hw/c1/r1.2/aux1.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/aux1.kicad_sch",
+      "sha256": "5723d19b6edee7d77d0fb79002c8b397af28d73c9b3c1f2cce055dca15baeb16"
+    },
+    {
+      "id": "R10",
+      "title": "외부 센서 AUX2",
+      "path": "hw/c1/r1.2/aux2.kicad_sch",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2/aux2.kicad_sch",
+      "sha256": "32ddac890630f47e87978599ec863c3052539859b674e06554be35e67556f970"
+    },
+    {
+      "id": "R11",
+      "title": "c1 리비전 이력",
+      "path": "hw/c1/DESIGN.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/DESIGN.md",
+      "sha256": "cadf122f84be717e3a7f6dc731b4c0a37b975c9c75ef7e699da37a43a1bc128d"
+    },
+    {
+      "id": "R12",
+      "title": "보드 family 판별·핀·전력 제한",
+      "path": "fw/moteus_hw.cc",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/moteus_hw.cc#L365",
+      "sha256": "ee993aa693b3a2782f2a006e1be2983497f8562f7b8032e95e23def4942293f4"
+    },
+    {
+      "id": "R13",
+      "title": "공통 PWM 핀",
+      "path": "fw/moteus_hw.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/moteus_hw.h#L37",
+      "sha256": "0e22d0d67825544244944b058f0500f43a66e1b068b5354b8bcfbf73927c41b4"
+    },
+    {
+      "id": "R14",
+      "title": "초기화·CAN 설정·메인 루프",
+      "path": "fw/moteus.cc",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/moteus.cc#L155",
+      "sha256": "678eef4b3cc474b6fd298146479f79c1034bce477184742b4944b9a9c032f2ca"
+    },
+    {
+      "id": "R15",
+      "title": "제어 설정과 모드",
+      "path": "fw/bldc_servo_structs.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/bldc_servo_structs.h#L497",
+      "sha256": "a61537139270cb59b418a654901e1e92db3f709defbf28e49aaf3b637efbfa64"
+    },
+    {
+      "id": "R16",
+      "title": "PWM/ADC/ISR·전류 offset",
+      "path": "fw/bldc_servo.cc",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/bldc_servo.cc#L433",
+      "sha256": "4da42d4e2037dbe125651b427c2d5c2388a8548e1ef238b619b12aee090350b3"
+    },
+    {
+      "id": "R17",
+      "title": "제어율·모드 전환·보호·정지",
+      "path": "fw/bldc_servo_control.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/bldc_servo_control.h#L134",
+      "sha256": "a40df346312b2bc8c386b1097cae34bd33da01f57093f08532441e0d8b3d36ad"
+    },
+    {
+      "id": "R18",
+      "title": "DRV8323 설정 기본값",
+      "path": "fw/drv8323.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/drv8323.h#L224",
+      "sha256": "742a5d0dc3d53102ae0f7a9a039d95072c67453a126dd19d67d7f8385739307c"
+    },
+    {
+      "id": "R19",
+      "title": "DRV8323 enable·SPI·출력",
+      "path": "fw/drv8323.cc",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/drv8323.cc#L77",
+      "sha256": "ac78ce45a722ce6ce18219bb44f4220a6b2f1064446c4d78def74c01e863a1fc"
+    },
+    {
+      "id": "R20",
+      "title": "CAN 레지스터와 AUX 연결",
+      "path": "fw/moteus_controller.cc",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/moteus_controller.cc#L370",
+      "sha256": "4fbd57c06ba761ecdcfefb66b8724b222fca6db25a1cb8515c3c61569169ce27"
+    },
+    {
+      "id": "R21",
+      "title": "엔코더 취득·위치 처리",
+      "path": "fw/motor_position.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/motor_position.h#L64",
+      "sha256": "657fcefd75136f48043b0e86849ef7511650e85622a0cf56799cc82f901bf024"
+    },
+    {
+      "id": "R22",
+      "title": "온보드 엔코더 기본 모드",
+      "path": "fw/aux_port.h",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/fw/aux_port.h#L65",
+      "sha256": "d8acb688608885e69bf6dc4011a14a2b209f83b93685757a7db3b7ddb065a4ad"
+    },
+    {
+      "id": "R23",
+      "title": "제품 사양과 전력 제한",
+      "path": "docs/reference/hardware.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/reference/hardware.md#L12",
+      "sha256": "a341960816fcb0af8b21de9db4025ee12a21dde25298d834340d937e2b95c80d"
+    },
+    {
+      "id": "R24",
+      "title": "명령 프로토콜",
+      "path": "docs/protocol/can.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/protocol/can.md#L19",
+      "sha256": "638b392377b4a8d2ba94479eba4d39272a6a64d6213556e1e1beb3a6a8cdc99c"
+    },
+    {
+      "id": "R25",
+      "title": "위치·속도·토크 명령 의미",
+      "path": "docs/guides/control-modes.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/guides/control-modes.md#L5",
+      "sha256": "d05a1349f85c5d6a8010c321c709522e60d4789a9fbdb29f270bf7e9d3b216e1"
+    },
+    {
+      "id": "R26",
+      "title": "전원·회생의 외부 책임",
+      "path": "docs/guides/electrical-setup.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/guides/electrical-setup.md#L82",
+      "sha256": "d917c2ce33bed52fcb1950f937dd9d1bdf1c572a167ed7a6d88bcb4b6d4d8a3b"
+    },
+    {
+      "id": "R27",
+      "title": "제어 구조 설명",
+      "path": "docs/reference/theory.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/reference/theory.md",
+      "sha256": "47f99ad1888d104de6b1ecb03d9e2190ff8f5ac2f89dbace8bfbec5b8054ea6d"
+    },
+    {
+      "id": "R28",
+      "title": "설정·타임아웃",
+      "path": "docs/reference/configuration.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/reference/configuration.md#L290",
+      "sha256": "f40d5c717380057c3d7993e982e8f04e6337824a85b9d9c08690bef52947723e"
+    },
+    {
+      "id": "R29",
+      "title": "빌드·SWD·CAN 업데이트",
+      "path": "docs/reference/firmware.md",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/docs/reference/firmware.md",
+      "sha256": "c948ac280fa75ac6795f408b7205e171bee1d61fb06e65e5a538a474e42386a9"
+    },
+    {
+      "id": "R30",
+      "title": "저장소 라이선스",
+      "path": "LICENSE",
+      "url": "https://github.com/mjbots/moteus/blob/8f747f4ac448d117c1390b77ca2d80c27e751a56/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

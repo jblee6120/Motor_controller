@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">원본 moteus 구동 모드의 주요 전이</title><desc id="desc">stopped에서 구동 명령을 받으면 enabling, 전류 offset calibration, active로 전이한다. Position timeout과 Fault는 stopped 명령으로 해제한다.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#567888"/></marker></defs>
+<style>text{font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;fill:#19374b}.box{fill:#fff;stroke:#9cbac6;stroke-width:1.5;rx:12}.active{fill:#e6f6ef;stroke:#5aa58f}.alert{fill:#fff4e7;stroke:#c79a60}.h{font-size:17px;font-weight:700}.sub{font-size:12px;fill:#627989}.l{fill:none;stroke:#567888;stroke-width:2;marker-end:url(#a)}</style>
+<rect width="1100" height="430" rx="14" fill="#f5f9fa"/>
+<text x="25" y="31" class="h">주요 모드 전이 · 원본 동작의 부분 모델</text>
+<rect class="box" x="25" y="103" width="195" height="85"/><text x="45" y="133" class="h">Stopped · mode 0</text><text x="45" y="159" class="sub">초기 상태 / 출력 후처리</text>
+<rect class="box" x="290" y="103" width="195" height="85"/><text x="309" y="133" class="h">Enabling · mode 2</text><text x="309" y="159" class="sub">DRV enable / SPI 설정</text>
+<rect class="box" x="555" y="103" width="220" height="85"/><text x="575" y="133" class="h">Calibrating · mode 3</text><text x="575" y="159" class="sub">전류 offset 256회 / 완료 mode 4</text>
+<rect class="box active" x="855" y="103" width="220" height="85"/><text x="875" y="133" class="h">Active · mode 10 등</text><text x="875" y="159" class="sub">position / 속도·토크 명령</text>
+<path class="l" d="M220 145H290"/><text x="230" y="88" class="sub">구동 명령</text>
+<path class="l" d="M485 145H555"/><text x="492" y="88" class="sub">DRV 준비</text>
+<path class="l" d="M775 145H855"/><text x="777" y="88" class="sub">교정 완료</text>
+<rect class="box alert" x="390" y="278" width="260" height="85"/><text x="410" y="308" class="h">Fault · mode 1</text><text x="410" y="335" class="sub">고장 보고 / 원본 stopped 처리 경로</text>
+<rect class="box alert" x="785" y="278" width="290" height="85"/><text x="805" y="308" class="h">Position timeout · mode 11</text><text x="805" y="335" class="sub">기본 fallback: 영속도 제어 mode 12</text>
+<path class="l" d="M980 188V278"/><text x="988" y="225" class="sub">watchdog 만료</text><text x="988" y="244" class="sub">기본 0.1 s</text>
+<path class="l" d="M886 188V225H520V278"/><text x="565" y="216" class="sub">driver / 전압 / 온도 등 fault</text>
+<path class="l" d="M390 320H122V188"/><text x="150" y="310" class="sub">mode 0 명령</text>
+<path class="l" d="M930 363V390H72V188"/><text x="415" y="412" class="sub">timeout도 mode 0 명령을 통해 해제</text>
+<path class="l" d="M966 103V57H122V103"/><text x="490" y="49" class="sub">명시적인 mode 0 명령: 원본 stop 후처리</text>
+<text x="25" y="251" class="sub">Stopped는 모터의 기계적 정지를 뜻하지 않는다.</text>
+</svg>

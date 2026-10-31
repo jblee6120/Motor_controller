@@ -357,7 +357,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(records)
         if path == "/":
             path = "/index.html"
-        if path not in ("/index.html", "/guide.html", "/app.js", "/style.css"):
+        if path not in ("/index.html", "/guide.html", "/sys3.html", "/app.js", "/style.css"):
             return self.send_error(404)
         file = HERE / "static" / path[1:]
         body = file.read_bytes()
