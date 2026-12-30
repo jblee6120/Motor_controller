@@ -1,0 +1,7 @@
+Based on the mjbots moteus c1 r1.2 design, Apache License 2.0.
+Copyright (c) mjbots Robotic Systems, LLC. See LICENSE.moteus in the KiCad project.
+Reference https://github.com/mjbots/moteus/tree/8f747f4ac448d117c1390b77ca2d80c27e751a56/hw/c1/r1.2
+Modified for Rev.A 64-pin 3PWM review. Mechanical datum, power copper, footprints
+and selected routes adapted. Signal routing and Kelvin entry points changed.
+The local XT30 footprint has shortened silk lines. Not for manufacture.
+Six-layer routing study, unchanged 38 mm outline, review only.

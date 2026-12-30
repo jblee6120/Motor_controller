@@ -1,0 +1,48 @@
+ERC report (2026-12-30T22:33:43, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /01 MCU/
+
+***** Sheet /01 MCU/LED Sense/
+
+***** Sheet /02 Power/
+
+***** Sheet /02 Power/Power Input/
+
+***** Sheet /02 Power/Bulk Capacitance/
+
+***** Sheet /03 Drive/
+
+***** Sheet /03 Drive/PWM interlock/
+
+***** Sheet /03 Drive/Gate Driver/
+
+***** Sheet /03 Drive/H Bridge A/
+
+***** Sheet /03 Drive/H Bridge B/
+
+***** Sheet /03 Drive/H Bridge C/
+
+***** Sheet /04 Sensing/
+
+***** Sheet /04 Sensing/Current Sense/
+
+***** Sheet /04 Sensing/VT Sense/
+
+***** Sheet /05 Communication/
+
+***** Sheet /05 Communication/aux1/
+
+***** Sheet /05 Communication/aux2/
+
+***** Sheet /05 Communication/CAN/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

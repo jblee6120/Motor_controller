@@ -1,0 +1,4 @@
+parts 141 pins 484 nets 116 board 145 surfaces Counter({'B.Cu': 81, 'F.Cu': 64})
+segments 1399 vias 386 zones 49
+DRC Counter() unconnected 0 nets 0 parity 0
+Counter()

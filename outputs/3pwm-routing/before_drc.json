@@ -1,0 +1,727 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-30T22:11:24",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [],
+    "source": "RevA_3PWM_layout_G0.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "영역 [GND] on In1.Cu, 우선순위 1",
+                    "pos": {
+                        "x": 51.2,
+                        "y": 64.4
+                    },
+                    "uuid": "bfa3b605-5539-4d0b-af7a-36329faf391f"
+                },
+                {
+                    "description": "영역 [GND] on B.Cu, 우선순위 36",
+                    "pos": {
+                        "x": 58.65,
+                        "y": 67.7
+                    },
+                    "uuid": "a5bb88af-96fd-4c15-922d-3a17e3cd6398"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [GND]의 C37 위B.Cu",
+                    "pos": {
+                        "x": 65.9,
+                        "y": 66.67
+                    },
+                    "uuid": "98d50d9b-fe3a-4318-936b-c4a293af3e66"
+                },
+                {
+                    "description": "패드 13 [GND]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 67.09805,
+                        "y": 68.7
+                    },
+                    "uuid": "e9b3ba69-0b00-45ac-94aa-00c50495557b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "배선 [GND] on B.Cu, 길이 1.0607 mm",
+                    "pos": {
+                        "x": 73.1,
+                        "y": 73.3
+                    },
+                    "uuid": "f4e34f19-16dc-4802-9ad7-2a47846bf945"
+                },
+                {
+                    "description": "패드 32 [GND]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 72.671142,
+                        "y": 74.678858
+                    },
+                    "uuid": "1cc9a8ea-f7ef-444f-a8e8-2b463da187da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [GND]의 C33 위B.Cu",
+                    "pos": {
+                        "x": 88.375,
+                        "y": 70.52
+                    },
+                    "uuid": "01a5378f-c056-4b97-8918-431f99772bc8"
+                },
+                {
+                    "description": "배선 [GND] on B.Cu, 길이 0.9899 mm",
+                    "pos": {
+                        "x": 87.35,
+                        "y": 67.55
+                    },
+                    "uuid": "eeaf1ea8-0f2b-48f4-84ff-1adc6510d80e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "영역 [V+] on In2.Cu, 우선순위 34",
+                    "pos": {
+                        "x": 54.1,
+                        "y": 63.5
+                    },
+                    "uuid": "b70eaada-166b-4548-a3ce-f7bf9a7827de"
+                },
+                {
+                    "description": "영역 [V+] on B.Cu, 우선순위 35",
+                    "pos": {
+                        "x": 55.35,
+                        "y": 66.75
+                    },
+                    "uuid": "4c73ba86-20af-44c3-a5da-df00f9562399"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "영역 [V+] on In2.Cu, 우선순위 0",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 51.2
+                    },
+                    "uuid": "4f094a54-e8da-4c3c-8736-30db7d09254f"
+                },
+                {
+                    "description": "영역 [V+] on B.Cu, 우선순위 6",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 51.25
+                    },
+                    "uuid": "a6185c43-ad21-45e9-abe7-359e16ec9ef5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "영역 [V+] on F.Cu, 우선순위 26",
+                    "pos": {
+                        "x": 73.8,
+                        "y": 69.65
+                    },
+                    "uuid": "2e75d742-ea66-4dd6-b832-ad9cb1b63729"
+                },
+                {
+                    "description": "영역 [V+] on B.Cu, 우선순위 27",
+                    "pos": {
+                        "x": 75.55,
+                        "y": 69.1
+                    },
+                    "uuid": "01ea24e1-106d-4862-836c-24ddd84b99de"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [+3V]의 R28 위B.Cu",
+                    "pos": {
+                        "x": 66.19,
+                        "y": 73.65
+                    },
+                    "uuid": "06b64f7e-5b13-4241-a028-fc8adc87e9b2"
+                },
+                {
+                    "description": "배선 [+3V] on F.Cu, 길이 0.6500 mm",
+                    "pos": {
+                        "x": 65.6,
+                        "y": 72.3
+                    },
+                    "uuid": "4fc68100-c515-49c7-855d-6bbab12b8c40"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 12 [+3V]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 67.09805,
+                        "y": 69.350001
+                    },
+                    "uuid": "bbb376f8-521a-4096-9f4a-a8992140e76c"
+                },
+                {
+                    "description": "배선 [+3V] on B.Cu, 길이 2.7500 mm",
+                    "pos": {
+                        "x": 69.75,
+                        "y": 69.0
+                    },
+                    "uuid": "a98f5f54-5bb8-4522-b15f-463076057904"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "배선 [+3V] on B.Cu, 길이 0.6500 mm",
+                    "pos": {
+                        "x": 69.65,
+                        "y": 72.95
+                    },
+                    "uuid": "0f752b03-adbc-419a-bed2-fdf4710cbd0a"
+                },
+                {
+                    "description": "패드 24 [+3V]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 69.277031,
+                        "y": 72.911093
+                    },
+                    "uuid": "d83be8f9-fab4-4e58-a93f-2a98c2639444"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 1 [+3V]의 R52 위F.Cu",
+                    "pos": {
+                        "x": 73.325,
+                        "y": 77.0
+                    },
+                    "uuid": "b8c461c5-966b-4401-9e78-56058fa68c8f"
+                },
+                {
+                    "description": "배선 [+3V] on B.Cu, 길이 0.7500 mm",
+                    "pos": {
+                        "x": 71.55,
+                        "y": 79.3
+                    },
+                    "uuid": "ffec09ab-cb43-499f-9e42-9cd05c6d7545"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 1 [+3V]의 C8 위F.Cu",
+                    "pos": {
+                        "x": 79.38,
+                        "y": 78.27
+                    },
+                    "uuid": "19212c76-8bf0-458c-a6bc-9a73196ecb46"
+                },
+                {
+                    "description": "배선 [+3V] on B.Cu, 길이 0.6364 mm",
+                    "pos": {
+                        "x": 76.8,
+                        "y": 79.45
+                    },
+                    "uuid": "0939b643-4182-431a-9695-08637b5afebb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 29 [+3V]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 82.520861,
+                        "y": 77.690458
+                    },
+                    "uuid": "df2b031d-1933-4b11-b5ac-9dee0dfd74b0"
+                },
+                {
+                    "description": "패드 32 [+3V]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 83.581521,
+                        "y": 78.751118
+                    },
+                    "uuid": "7f20dea4-704f-4699-81c9-10cf7faf5620"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "배선 [+3V] on In1.Cu, 길이 4.6500 mm",
+                    "pos": {
+                        "x": 85.3,
+                        "y": 74.2
+                    },
+                    "uuid": "09798c51-d5d2-4503-b95e-5d7d36037fd3"
+                },
+                {
+                    "description": "배선 [+3V] on B.Cu, 길이 1.3000 mm",
+                    "pos": {
+                        "x": 83.65,
+                        "y": 75.3
+                    },
+                    "uuid": "d0901679-169a-4ba9-8c7b-6c9ca9410dcf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "배선 [/VBAT_SENSE] on F.Cu, 길이 0.7778 mm",
+                    "pos": {
+                        "x": 82.8,
+                        "y": 73.8
+                    },
+                    "uuid": "1611236e-5ee8-400e-be42-e79d191eafe4"
+                },
+                {
+                    "description": "패드 43 [/VBAT_SENSE]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 80.045988,
+                        "y": 85.009013
+                    },
+                    "uuid": "3cd9e816-c3b7-4bbd-a807-3b07c25761e7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "배선 [/DRIVE_ARM] on In1.Cu, 길이 0.3536 mm",
+                    "pos": {
+                        "x": 78.95,
+                        "y": 76.05
+                    },
+                    "uuid": "d34c5324-5dc3-404c-bfb1-37f7e73367e1"
+                },
+                {
+                    "description": "패드 23 [/DRIVE_ARM]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 80.399541,
+                        "y": 75.569138
+                    },
+                    "uuid": "ba0f0e54-df47-4181-9064-6cb2eadd1bb7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 22 [/CUR2]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 68.569924,
+                        "y": 72.203986
+                    },
+                    "uuid": "feeebc26-dad2-4579-b2aa-02ca34437549"
+                },
+                {
+                    "description": "패드 1 [/CUR2]의 R14 위B.Cu",
+                    "pos": {
+                        "x": 80.989376,
+                        "y": 72.310624
+                    },
+                    "uuid": "c11f7161-0466-40dc-824f-487d5c3c6f4e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 12 [/DRV8323_FAULT]의 U7 위B.Cu",
+                    "pos": {
+                        "x": 63.2,
+                        "y": 67.1575
+                    },
+                    "uuid": "b7e59a66-6c17-4571-bf23-969c0836c908"
+                },
+                {
+                    "description": "패드 25 [/DRV8323_FAULT]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 69.630583,
+                        "y": 73.264645
+                    },
+                    "uuid": "6d8a7247-5ae0-4eb8-be41-a82a7b74952b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 25 [/DRV8323_FAULT]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 69.630583,
+                        "y": 73.264645
+                    },
+                    "uuid": "6d8a7247-5ae0-4eb8-be41-a82a7b74952b"
+                },
+                {
+                    "description": "패드 2 [/DRV8323_FAULT]의 R3 위B.Cu",
+                    "pos": {
+                        "x": 67.16,
+                        "y": 79.6
+                    },
+                    "uuid": "80ebf751-224d-4014-b1dd-e16f2af7adf8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 11 [/DRV8323_FAULT]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 73.788092,
+                        "y": 75.215585
+                    },
+                    "uuid": "8b99c670-ca31-4f11-a190-dfea18790eb8"
+                },
+                {
+                    "description": "패드 25 [/DRV8323_FAULT]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 69.630583,
+                        "y": 73.264645
+                    },
+                    "uuid": "6d8a7247-5ae0-4eb8-be41-a82a7b74952b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [Net-(U4-DVDD)]의 C17 위B.Cu",
+                    "pos": {
+                        "x": 71.87,
+                        "y": 74.67
+                    },
+                    "uuid": "e6ad53a1-5362-4803-9966-977b2f8993e8"
+                },
+                {
+                    "description": "패드 33 [Net-(U4-DVDD)]의 U4 위F.Cu",
+                    "pos": {
+                        "x": 73.024694,
+                        "y": 74.325305
+                    },
+                    "uuid": "10ded89f-3535-4bf4-b488-fc09fd32e31e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [/03 Drive/INL_COMMON]의 U7 위B.Cu",
+                    "pos": {
+                        "x": 63.85,
+                        "y": 72.8825
+                    },
+                    "uuid": "8465c118-0bfe-4f39-b4d3-5ffa0918d29e"
+                },
+                {
+                    "description": "패드 5 [/03 Drive/INL_COMMON]의 U7 위B.Cu",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 72.8825
+                    },
+                    "uuid": "a34ff04a-1379-4706-8d99-07549cb7259a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [/FCUR2]의 R14 위B.Cu",
+                    "pos": {
+                        "x": 81.710624,
+                        "y": 71.589376
+                    },
+                    "uuid": "9e2f724d-80dd-42c1-93fc-3b0ac6601ea6"
+                },
+                {
+                    "description": "배선 [/FCUR2] on B.Cu, 길이 0.4950 mm",
+                    "pos": {
+                        "x": 80.2,
+                        "y": 73.25
+                    },
+                    "uuid": "3d5f4727-29b4-4d7b-a2d4-df357f6963aa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [/AUX2_A]의 R24 위B.Cu",
+                    "pos": {
+                        "x": 86.785,
+                        "y": 76.475
+                    },
+                    "uuid": "24826608-6403-4ed1-b190-7848ced111ac"
+                },
+                {
+                    "description": "패드 6 [/AUX2_A]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 72.020326,
+                        "y": 76.983351
+                    },
+                    "uuid": "c8ea3ea4-fb26-412a-a99f-a69703a73d10"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 1 [/AUX2_A]의 C36 위B.Cu",
+                    "pos": {
+                        "x": 88.375,
+                        "y": 80.93
+                    },
+                    "uuid": "41b20c7f-702a-492d-8a8c-6665df90f4ca"
+                },
+                {
+                    "description": "패드 2 [/AUX2_A]의 R24 위B.Cu",
+                    "pos": {
+                        "x": 86.785,
+                        "y": 76.475
+                    },
+                    "uuid": "24826608-6403-4ed1-b190-7848ced111ac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 1 [/AS5047_CS]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 72.90195,
+                        "y": 68.049999
+                    },
+                    "uuid": "2db60417-c0b5-4b06-8d9a-98d06f6942e2"
+                },
+                {
+                    "description": "패드 2 [/AS5047_CS]의 R37 위B.Cu",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 80.925
+                    },
+                    "uuid": "a30005d4-0982-4023-a831-a152c20b23d5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 26 [/AS5047_CS]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 81.460201,
+                        "y": 76.629798
+                    },
+                    "uuid": "7fc3fec8-a44f-41f1-8f1d-e58f587358a8"
+                },
+                {
+                    "description": "패드 1 [/AS5047_CS]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 72.90195,
+                        "y": 68.049999
+                    },
+                    "uuid": "2db60417-c0b5-4b06-8d9a-98d06f6942e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 2 [/AUX1_A]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 72.90195,
+                        "y": 68.7
+                    },
+                    "uuid": "7c9ca689-9e77-4a2b-ac99-c430a54ea20c"
+                },
+                {
+                    "description": "패드 19 [/AUX1_A]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 78.985327,
+                        "y": 74.154924
+                    },
+                    "uuid": "c7aa10ec-1612-4379-8a44-013428d658ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 4 [/AUX1_C]의 U6 위B.Cu",
+                    "pos": {
+                        "x": 72.90195,
+                        "y": 70.0
+                    },
+                    "uuid": "0a7b94d4-685e-4879-9286-50cebfc1e775"
+                },
+                {
+                    "description": "패드 21 [/AUX1_C]의 U3 위B.Cu",
+                    "pos": {
+                        "x": 79.692434,
+                        "y": 74.862031
+                    },
+                    "uuid": "29802519-65de-4d31-83d7-c9a087827ac4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "패드 1 [/FCUR3]의 C25 위B.Cu",
+                    "pos": {
+                        "x": 82.089411,
+                        "y": 73.839411
+                    },
+                    "uuid": "b2211202-73c2-4641-b96d-719a916080e6"
+                },
+                {
+                    "description": "패드 2 [/FCUR3]의 R15 위B.Cu",
+                    "pos": {
+                        "x": 83.260624,
+                        "y": 72.239376
+                    },
+                    "uuid": "5063c4dd-3664-4ade-b4ef-dcce02ea13ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

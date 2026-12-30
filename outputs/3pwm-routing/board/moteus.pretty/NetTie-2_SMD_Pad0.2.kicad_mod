@@ -1,0 +1,96 @@
+(footprint "NetTie-2_SMD_Pad0.2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Net tie, 2 pin, 0.5mm square SMD pads")
+	(tags "net tie")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0fa98712-7020-407b-96d4-f24399c03749")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NetTie-2_SMD_Pad0.2"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cfd6692-f3bc-465f-afad-224858d5077b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13725ea5-0b14-4fd8-bd71-cf7917c4c089")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Net tie, 2 pins"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88f98264-cd5f-4a72-a151-b2618f26fb48")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "exclude_from_bom" ""
+		(at 63.115 249.235 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70cc5706-fd65-4cf0-86a3-be865ef21457")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "H Bridge A")
+	(sheetfile "h_bridge.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.12 -0.127) (xy 0.13 -0.127) (xy 0.13 0.127) (xy -0.12 0.127)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "225f53e5-6c37-44dc-b668-c29e211f4b10")
+	)
+	(pad "1" smd circle
+		(at -0.127 0)
+		(size 0.254 0.254)
+		(layers "F.Cu")
+		(uuid "7db8ec61-c244-4050-9bbf-d8a6079cbda8")
+	)
+	(pad "2" smd circle
+		(at 0.127 0)
+		(size 0.254 0.254)
+		(layers "F.Cu")
+		(uuid "f4e6d5ef-00b7-4a1c-8613-91cacd96895f")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,99 @@
+(footprint "NetTie-2_SMD_Pad0.254mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Net tie, 2 pin, 0.5mm square SMD pads")
+	(tags "net tie")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2c6fbba6-841c-4297-ab6a-4782838cac2d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "NetTie-2_SMD_Pad0.254mm"
+		(at 0 1.2 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19171d3e-bec2-4f77-9c65-ed5a4db93494")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "3ac8e05b-e79e-4bd0-b6e4-7b21d6d7ba9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" "Net tie, 2 pins"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "3357b3bd-a4ee-4292-8684-34c14d350998")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "exclude_from_bom" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c528648c-5215-4dfb-9283-c1f24bc89762")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "Power Input")
+	(sheetfile "power_input.kicad_sch")
+	(attr exclude_from_pos_files exclude_from_bom)
+	(net_tie_pad_groups "1, 2")
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.31 -0.297) (xy 0.3 -0.297) (xy 0.3 0.297) (xy -0.31 0.297)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "0e11284d-f17c-4e3c-92f7-64001e373a96")
+	)
+	(pad "1" smd circle
+		(at -0.3 0)
+		(size 0.6 0.6)
+		(layers "F.Cu")
+		(uuid "4eb260c3-d8d5-4077-b5fa-b98eab84babf")
+	)
+	(pad "2" smd circle
+		(at 0.3 0)
+		(size 0.6 0.6)
+		(layers "F.Cu")
+		(uuid "0073279f-894b-4c57-8a10-4f6e26054594")
+	)
+	(embedded_fonts no)
+)
